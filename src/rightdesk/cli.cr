@@ -16,6 +16,7 @@ require "./commands/customers"
 require "./commands/partners"
 require "./commands/leads"
 require "./commands/imports"
+require "./commands/tickets"
 
 module RightDesk
   module CLI
@@ -41,6 +42,7 @@ module RightDesk
       stages:list stages:create stages:update stages:reorder stages:delete
       products:list products:get products:create products:update products:activate products:deactivate products:delete
       leads:list leads:get leads:create leads:update leads:delete leads:move leads:qualify leads:disqualify leads:convert
+      tickets:list tickets:get tickets:reply tickets:close tickets:spam
     ]
 
     def self.run(argv : Array(String)) : Nil
@@ -144,6 +146,11 @@ module RightDesk
       app.add ImportsGetCommand.new
       app.add ImportsStartCommand.new
       app.add ImportsSkippedCommand.new
+      app.add TicketsListCommand.new
+      app.add TicketsGetCommand.new
+      app.add TicketsReplyCommand.new
+      app.add TicketsCloseCommand.new
+      app.add TicketsSpamCommand.new
 
       status = app.run(ACON::Input::ARGV.new(preprocess(argv)))
       exit(RightDesk.exit_code? || status.value)

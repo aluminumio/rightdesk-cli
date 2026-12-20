@@ -25,10 +25,11 @@ Three ways to get help at the terminal, always authoritative:
 | customers | list, get, create, update, timeline | [customers.md](commands/customers.md) |
 | partners | list, get, create, update, timeline | [partners.md](commands/partners.md) |
 | leads | list, get, create, update, delete, move, qualify, disqualify, convert | [leads.md](commands/leads.md) |
+| tickets | list, get, reply, close, spam | [tickets.md](commands/tickets.md) |
 
 ## Conventions
 
-- **Destructive** verbs (`delete`, `contacts merge`) and **outward** ones (`leads convert`) require `--yes`.
+- **Destructive** verbs (`delete`, `contacts merge`) and **outward** ones (`leads convert`, `tickets reply`) require `--yes`.
   So does **importing** — a `--yes`-less `contacts import` uploads the file and shows the detected column
   mapping without writing anything.
 - Writes are **idempotent** where an `--external-id` flag exists (companies, products, customers, partners,

@@ -53,8 +53,9 @@ Full reference, one page per noun, under [`docs/`](docs/README.md):
 | customers | list, get, create, update, timeline | [customers](docs/commands/customers.md) |
 | partners | list, get, create, update, timeline | [partners](docs/commands/partners.md) |
 | leads | list, get, create, update, delete, move, qualify, disqualify, convert | [leads](docs/commands/leads.md) |
+| tickets | list, get, reply, close, spam | [tickets](docs/commands/tickets.md) |
 
-Destructive verbs (`delete`, `contacts merge`) and outward ones (`leads convert`) require `--yes`, and so
+Destructive verbs (`delete`, `contacts merge`) and outward ones (`leads convert`, `tickets reply`) require `--yes`, and so
 does importing — see [`rd imports`](docs/commands/imports.md).
 
 ## Output contract
